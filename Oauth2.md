@@ -4,13 +4,13 @@
 
 <https://discord.com/developers/docs/topics/oauth2>  
 
-| name | param | description |
+| name | params | description |
 |---|---|---|
-| getToken()  | code | Get user or bot Bearer Token. |
-| getCredentials()  | bearer_token | Get user credentials. |
-| getClientCredentials()  | scope | Get bot owner credentials. |
-| refreshToken()  | refresh_token | Refresh a Bearer Token. |
-| revokeToken()  | bearer_token | Revoke a Bearer Token. |  
+| getToken()  | CLIENT_ID, CLIENT_SECRET, OAUTH2_REDIRECT, CODE | Get user or bot Bearer Token. |
+| getCredentials()  | BEARER_TOKEN | Get user credentials. |
+| getClientCredentials()  | CLIENT_ID, CLIENT_SECRET, SCOPE | Get bot owner credentials. |
+| refreshToken()  | CLIENT_ID, CLIENT_SECRET, REFRESH_TOKEN | Refresh a Bearer Token. |
+| revokeToken()  | CLIENT_ID, CLIENT_SECRET, BEARER_TOKEN | Revoke a Bearer Token. |  
 
 **<u>OAUTH2_REDIRECT</u>:** is the url endpoint for your Oauth2.  
 **This is the same redirect url used for your oauth2 authorization link that was generated in the Discord developers portal.*  
