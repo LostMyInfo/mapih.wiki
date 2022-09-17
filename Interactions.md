@@ -1,9 +1,9 @@
-## Intro
+### Intro
 
 
 
 
-## Callbacks:
+### Callbacks:
 **https://discord.com/developers/docs/interactions/receiving-and-responding#interaction-response-object-interaction-callback-type**  
 
 | name | type | description |
@@ -19,7 +19,7 @@
 | callback.delete_original  | @ | Delete original interaction. |
 
 
-## FollowUps:
+### FollowUps:
 **https://discord.com/developers/docs/interactions/receiving-and-responding#followup-messages**  
 
 | name  | description  |
