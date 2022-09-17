@@ -18,15 +18,15 @@
 #### Basic Usage
 
 ```js
-const oauth2 = require('discord-oauth2-zero');  
+const api = require(`mapih`);
 
-let bearerToken = await oauth2.getToken(CLIENT_ID, CLIENT_SECRET, OAUTH2_REDIRECT, CODE);  
-let refreshToken = await oauth2.refreshToken(CLIENT_ID, CLIENT_SECRET, REFRESH_TOKEN);  
-let clientCredentials = await oauth2.getClientCredentials(CLIENT_ID, CLIENT_SECRET, SCOPE);  
-let credentials = await oauth2.getCredentials(BEARER_TOKEN);  
+let bearerToken = await api.Discord.Oauth2.getToken(CLIENT_ID, CLIENT_SECRET, OAUTH2_REDIRECT, CODE);  
+let refreshToken = await api.Discord.Oauth2.refreshToken(CLIENT_ID, CLIENT_SECRET, REFRESH_TOKEN);  
+let clientCredentials = await api.Discord.Oauth2.getClientCredentials(CLIENT_ID, CLIENT_SECRET, SCOPE);  
+let credentials = await api.Discord.Oauth2.getCredentials(BEARER_TOKEN);  
 
 revokeToken() is still untested  
-let revoked = await oauth2.revokeToken(CLIENT_ID, CLIENT_SECRET, BEARER_TOKEN);
+let revoked = await api.Discord.Oauth2.revokeToken(CLIENT_ID, CLIENT_SECRET, BEARER_TOKEN);
 ```
 
 Eventually more functions will be added.  
