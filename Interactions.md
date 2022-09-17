@@ -32,13 +32,13 @@
 ```js  
 const interaction = require('discord-interactions-zero');  
 
-await interaction.callback.defer(event, {ephemeral: false});
+await interaction.callback.defer(params, {ephemeral: false});
 
   let stuff = "Hello World";
 
   if (stuff) {
     try {
-      await interaction.followup.create(event, {
+      await interaction.followup.create(params, {
         ephemeral: false,
         content: stuff,
       });
@@ -52,7 +52,7 @@ await interaction.callback.defer(event, {ephemeral: false});
 ```js  
 const interaction = require('discord-interactions-zero');  
 
-await interaction.callback.modal_reply(event, {
+await interaction.callback.modal_reply(params, {
     custom_id: `suggestion`,
     title: `Suggestion Box`,
     components: [{
@@ -75,7 +75,7 @@ await interaction.callback.modal_reply(event, {
 ```js
 const interaction = require('discord-interactions-zero');
 
-await interaction.callback.reply(event, {
+await interaction.callback.reply(params, {
   ephemeral: true,
   content: '',
   embeds: [
@@ -133,10 +133,10 @@ await interaction.callback.reply(event, {
 ```js
 const interaction = require('discord-interactions-zero');
 
-await interaction.callback.component_defer(event, {ephemeral: true});
+await interaction.callback.component_defer(params, {ephemeral: true});
 
-  if (!event.member.roles.includes(roleid)) {
-    await interaction.followup.edit(event, {
+  if (!params.member.roles.includes(roleid)) {
+    await interaction.followup.edit(params, {
       message_id: @message.id,
       content: ``,
       embeds: [
