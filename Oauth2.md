@@ -32,3 +32,5 @@ let revoked = await api.Discord.Oauth2.revokeToken(CLIENT_ID, CLIENT_SECRET, BEA
 
 
 A tutorial is available: [Here](https://autocode.com/Good-sie/threads/oauth2-flow-for-autocode-tutorial-oauth-house-ghastli-72f7eae9/).  
+
+[Back to Top](https://github.com/gidsola/mapih/wiki/Oauth2)
