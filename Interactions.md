@@ -30,15 +30,15 @@
 ### Examples:
 
 ```js  
-const interaction = require('discord-interactions-zero');  
+const api = require(`mapih`);   
 
-await interaction.callback.defer(params, {ephemeral: false});
+await api.Discord.Interactions.callback.defer(params, {ephemeral: false});
 
   let stuff = "Hello World";
 
   if (stuff) {
     try {
-      await interaction.followup.create(params, {
+      await api.Discord.Interactions.followup.create(params, {
         ephemeral: false,
         content: stuff,
       });
@@ -50,9 +50,9 @@ await interaction.callback.defer(params, {ephemeral: false});
 
 
 ```js  
-const interaction = require('discord-interactions-zero');  
+const api = require(`mapih`);   
 
-await interaction.callback.modal_reply(params, {
+await api.Discord.Interactions.callback.modal_reply(params, {
     custom_id: `suggestion`,
     title: `Suggestion Box`,
     components: [{
@@ -73,9 +73,9 @@ await interaction.callback.modal_reply(params, {
 
 
 ```js
-const interaction = require('discord-interactions-zero');
+const api = require(`mapih`);   
 
-await interaction.callback.reply(params, {
+await api.Discord.Interactions.callback.reply(params, {
   ephemeral: true,
   content: '',
   embeds: [
@@ -131,9 +131,9 @@ await interaction.callback.reply(params, {
 
 
 ```js
-const interaction = require('discord-interactions-zero');
+const api = require(`mapih`);   
 
-await interaction.callback.component_defer(params, {ephemeral: true});
+await api.Discord.Interactions.callback.component_defer(params, {ephemeral: true});
 
   if (!params.member.roles.includes(roleid)) {
     await interaction.followup.edit(params, {
