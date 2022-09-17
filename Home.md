@@ -1,4 +1,5 @@
-Welcome to the mapih wiki!
+# Welcome to the Wiki!  
+
 Mapih is a collection of Discord Api handlers as well as other useful(I think anyways 😁) Utilities.
 
 <u>Table of Contents:</u>
