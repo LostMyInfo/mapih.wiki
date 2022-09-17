@@ -13,5 +13,5 @@ Mapih is a collection of Discord Api handlers as well as other useful(I think an
 
 #### Utils:  
  * ##### Https
- * ##### Aray
+ * ##### Aray - currently specific to [Z] project
  * ##### Timestamp
