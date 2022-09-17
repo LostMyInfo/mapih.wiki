@@ -3,7 +3,7 @@
 Mapih is a collection of Discord Api handlers as well as other useful(I think anyways 😁) Utilities.
 
 ### <u>Table of Contents:</u>  
-1. Discord:
+#### Discord:  
  * [Interactions](https://github.com/gidsola/mapih/wiki/Interactions)
  * [Oauth2](https://github.com/gidsola/mapih/wiki/Oauth2)
 
