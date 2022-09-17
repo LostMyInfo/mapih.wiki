@@ -148,3 +148,5 @@ await api.Discord.Interactions.callback.component_defer(params, {ephemeral: true
       components: ,
     });  
 ```  
+
+[Back to Top](https://github.com/gidsola/mapih/wiki/Interactions)
