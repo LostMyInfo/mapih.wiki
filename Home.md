@@ -4,6 +4,7 @@ Mapih is a collection of Discord Api handlers as well as other useful(I think an
 
 ### <u>Table of Contents:</u>  
 #### Discord:  
+ * ##### [Applications](https://github.com/gidsola/mapih/wiki/Applications)
  * ##### [AuditLog](https://github.com/gidsola/mapih/wiki/Auditlog)
  * ##### [Channels](https://github.com/gidsola/mapih/wiki/Channels)
  * ##### [Guilds](https://github.com/gidsola/mapih/wiki/Guilds)
