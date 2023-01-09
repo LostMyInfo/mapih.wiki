@@ -126,12 +126,23 @@
 
 ### createChannel
   - [Dev Docs](https://discord.com/developers/docs/resources/guild#create-guild-channel)
-  - Create a new [channel](https://discord.com/developers/docs/resources/channel#channel-object) object for the guild. Requires the `MANAGE_CHANNELS` permission. If setting permission overwrites, only permissions your bot has in the guild can be allowed/denied. Setting `MANAGE_ROLES` permission in [channel](https://discord.com/developers/docs/resources/channel#channel-object)s is only possible for guild administrators. Returns the new channel object on success. Fires a [Channel Create](https://discord.com/developers/docs/topics/gateway-events#channel-create) Gateway event.  
+  - Create a new [channel](https://discord.com/developers/docs/resources/channel#channel-object) object for the guild. Requires the `MANAGE_CHANNELS` permission. If setting permission overwrites, only permissions your bot has in the guild can be allowed/denied. Setting `MANAGE_ROLES` permission in [channels](https://discord.com/developers/docs/resources/channel#channel-object) is only possible for guild administrators. Returns the new channel object on success. Fires a [Channel Create](https://discord.com/developers/docs/topics/gateway-events#channel-create) Gateway event.  
 >**_📍_** All parameters to this endpoint are optional except for `name` and [`type`](https://discord.com/developers/docs/resources/channel#channel-object-channel-types).
 ```js
         const api = require('mapih');
         api.Discord.Guilds.channels.createChannel({
             name: 'some-guild-name',
             type: `0`
+        })
+```
+
+### modifyChannelPosition
+  - [Dev Docs](https://discord.com/developers/docs/resources/guild#modify-guild-channel-positions)
+  - Modify the positions of a set of [channel](https://discord.com/developers/docs/resources/channel#channel-object) objects for the guild. Requires `MANAGE_CHANNELS` permission. Returns a 204 empty response on success. Fires multiple [Channel Update](https://discord.com/developers/docs/topics/gateway-events#channel-update) Gateway events.
+```js
+        const api = require('mapih');
+        api.Discord.Guilds.channels.modifyChannelPosition({
+            channel_id: '0123456789123456789',
+            position: 1
         })
 ```
