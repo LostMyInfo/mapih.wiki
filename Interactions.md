@@ -26,51 +26,10 @@
 | followup.del  | Deletes a followup message for an Interaction.  |
 
 ### Examples:
+
 #### Callbacks
-##### defer
-```js  
-const api = require(`mapih`);   
 
-await api.Discord.Interactions.callback.defer(params, {ephemeral: false});
-
-  let stuff = "Hello World";
-
-  if (stuff) {
-    try {
-      await api.Discord.Interactions.followup.create(params, {
-        ephemeral: false,
-        content: stuff,
-      });
-    } catch (e) {
-      console.log(e);
-    }
-  }
-```  
-
-##### modal_reply
-```js  
-const api = require(`mapih`);   
-
-await api.Discord.Interactions.callback.modal_reply(params, {
-    custom_id: `suggestion`,
-    title: `Suggestion Box`,
-    components: [{
-      type: 1,
-      components: [{
-        type: 4,
-        custom_id: "suggestion",
-        label: "Suggestion:",
-        style: 2,
-        min_length: 1,
-        max_length: 300,
-        placeholder: "I love Ghastli!",
-        required: true
-      }]
-    }]
-  });
-```  
-
-
+##### reply
 ```js
 const api = require(`mapih`);   
 
@@ -127,6 +86,52 @@ await api.Discord.Interactions.callback.reply(params, {
   ],
 });
 ```
+
+##### defer
+```js  
+const api = require(`mapih`);   
+
+await api.Discord.Interactions.callback.defer(params, {ephemeral: false});
+
+  let stuff = "Hello World";
+
+  if (stuff) {
+    try {
+      await api.Discord.Interactions.followup.create(params, {
+        ephemeral: false,
+        content: stuff,
+      });
+    } catch (e) {
+      console.log(e);
+    }
+  }
+```  
+
+##### modal_reply
+```js  
+const api = require(`mapih`);   
+
+await api.Discord.Interactions.callback.modal_reply(params, {
+    custom_id: `suggestion`,
+    title: `Suggestion Box`,
+    components: [{
+      type: 1,
+      components: [{
+        type: 4,
+        custom_id: "suggestion",
+        label: "Suggestion:",
+        style: 2,
+        min_length: 1,
+        max_length: 300,
+        placeholder: "I love Ghastli!",
+        required: true
+      }]
+    }]
+  });
+```  
+
+
+
 
 
 ```js
