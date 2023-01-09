@@ -112,3 +112,14 @@
         })
 ```
 
+## Guilds channels  
+
+### getChannels
+  - [Dev Docs](https://discord.com/developers/docs/resources/guild#get-guild-channels)
+  - Returns a list of guild [channel](https://discord.com/developers/docs/resources/channel#channel-object) objects. Does not include threads.  
+```js
+        const api = require('mapih');
+        api.Discord.Guilds.channels.getChannels({
+            guild_id: '0123456789123456789'
+        })
+```
