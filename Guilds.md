@@ -142,7 +142,43 @@
 ```js
         const api = require('mapih');
         api.Discord.Guilds.channels.modifyChannelPosition({
+            guild_id: '0123456789123456789'
             channel_id: '0123456789123456789',
             position: 1
+        })
+```
+
+### listActiveThreads
+  - [Dev Docs](https://discord.com/developers/docs/resources/guild#list-active-guild-threads)
+  - Returns all active threads in the guild, including public and private threads. Threads are ordered by their `id`, in descending order.  
+```js
+        const api = require('mapih');
+        api.Discord.Guilds.channels.listActiveThreads({
+            guild_id: '0123456789123456789'
+        })
+```
+
+## Guilds.members
+
+### getMember
+  - [Dev Docs](https://discord.com/developers/docs/resources/guild#get-guild-member)
+  - Returns a [guild member](https://discord.com/developers/docs/resources/guild#guild-member-object) object for the specified user.  
+```js
+        const api = require('mapih');
+        api.Discord.Guilds.members.getMember({
+            guild_id: '0123456789123456789',
+            user_id: '0123456789123456789'
+        })
+```
+
+
+### getAllMembers
+  - [Dev Docs](https://discord.com/developers/docs/resources/guild#get-guild-channels)
+  - Returns a list of [guild member](https://discord.com/developers/docs/resources/guild#guild-member-object) objects that are members of the guild.  
+```js
+        const api = require('mapih');
+        api.Discord.Guilds.members.getAllMembers({
+            guild_id: '0123456789123456789',
+            limit: 50
         })
 ```
