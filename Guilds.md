@@ -80,7 +80,7 @@
 
 ### createGuildBan
   - [Dev Docs](https://discord.com/developers/docs/resources/guild#create-guild-ban)
-  - Create a guild ban, and optionally delete previous messages sent by the banned user. Requires the `BAN_MEMBERS` permission. Returns a 204 empty response on success. Fires a [Guild Ban Add](https://discord.com/developers/docs/topics/gateway-events#guild-ban-add) Gateway event.  
+  - Create a guild ban, and optionally delete previous messages sent by the banned user. Requires the `BAN_MEMBERS` permission. Returns a `204` empty response on success. Fires a [Guild Ban Add](https://discord.com/developers/docs/topics/gateway-events#guild-ban-add) Gateway event.  
 ```js
         const api = require('mapih');
         api.Discord.Guilds.createGuildBan({
@@ -88,3 +88,26 @@
             user_id: '0123456789123456789'
         })
 ```
+
+### removeGuildBan
+  - [Dev Docs](https://discord.com/developers/docs/resources/guild#remove-guild-ban)
+  - Remove the ban for a user. Requires the `BAN_MEMBERS` permissions. Returns a `204` empty response on success. Fires a [Guild Ban Remove](https://discord.com/developers/docs/topics/gateway-events#guild-ban-remove) Gateway event.  
+```js
+        const api = require('mapih');
+        api.Discord.Guilds.removeGuildBan({
+            guild_id: '0123456789123456789',
+            user_id: '0123456789123456789'
+        })
+```
+
+
+### getGuildRoles
+  - [Dev Docs](https://discord.com/developers/docs/resources/guild#get-guild-roles)
+  - Returns a list of [role](https://discord.com/developers/docs/topics/permissions#role-object) objects for the guild.  
+```js
+        const api = require('mapih');
+        api.Discord.Guilds.getGuildRoles({
+            guild_id: '0123456789123456789'
+        })
+```
+
