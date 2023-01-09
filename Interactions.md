@@ -36,54 +36,8 @@ const api = require(`mapih`);
 await api.Discord.Interactions.callback.reply(params, {
   ephemeral: true,
   content: '',
-  embeds: [
-    {
-      type: `rich`,
-      title: `title`,
-      description: `description.`,
-      color: 0x082020,
-      thumbnail: {
-        url: `https://`,
-        height: 0,
-        width: 0,
-      },
-      author: {
-        name: `author`,
-      },
-      footer: {
-        text: `footer text goes here, you can make it substantial.`,
-        icon_url: `https://`,
-      },
-    },
-  ],
-  components: [
-    {
-      type: 1,
-      components: [
-        {
-          style: 2,
-          label: `label`,
-          custom_id: `id`,
-          disabled: false,
-          type: 2,
-        },
-        {
-          style: 2,
-          label: `label`,
-          custom_id: `id`,
-          disabled: false,
-          type: 2,
-        },
-        {
-          style: 2,
-          label: `label`,
-          custom_id: `id`,
-          disabled: false,
-          type: 2,
-        },
-      ],
-    },
-  ],
+  embeds: [{}],
+  components: [{}],
 });
 ```
 
@@ -92,19 +46,11 @@ await api.Discord.Interactions.callback.reply(params, {
 const api = require(`mapih`);   
 
 await api.Discord.Interactions.callback.defer(params, {ephemeral: false});
-
-  let stuff = "Hello World";
-
-  if (stuff) {
-    try {
-      await api.Discord.Interactions.followup.create(params, {
-        ephemeral: false,
-        content: stuff,
-      });
-    } catch (e) {
-      console.log(e);
-    }
-  }
+    
+await api.Discord.Interactions.followup.create(params, {
+  ephemeral: false,
+  content: stuff,
+});
 ``` 
 ##### component_defer
 ```js
