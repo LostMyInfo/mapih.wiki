@@ -1,6 +1,7 @@
 
 ### create  
   - [Dev Docs](https://discord.com/developers/docs/resources/guild#create-guild)
+  - Create a new [guild](https://discord.com/developers/docs/resources/guild#guild-object). Returns a guild object on success. Fires a [Guild Create](https://discord.com/developers/docs/topics/gateway-events#guild-create) Gateway event.
 >**_📍_** This endpoint only requires a name. All other options are optional.
 ```js
         const api = require('mapih');
@@ -12,7 +13,7 @@
   
 ### getGuild  
   - [Dev Docs](https://discord.com/developers/docs/resources/guild#get-guild)
-  - If `with_counts` is set to `true`, this endpoint will also return `approximate_member_count` and `approximate_presence_count` for the guild.
+  - Returns the [guild](https://discord.com/developers/docs/resources/guild#guild-object) object for the given id. If `with_counts` is set to `true`, this endpoint will also return `approximate_member_count` and `approximate_presence_count` for the guild.
 ```js
         const api = require('mapih');
         api.Discord.Guilds.getGuild({
