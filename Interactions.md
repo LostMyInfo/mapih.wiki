@@ -105,7 +105,28 @@ await api.Discord.Interactions.callback.defer(params, {ephemeral: false});
       console.log(e);
     }
   }
-```  
+``` 
+##### component_defer
+```js
+const api = require(`mapih`);   
+
+await api.Discord.Interactions.callback.component_defer(params, {ephemeral: true});
+
+  if (!params.member.roles.includes(roleid)) {
+    await interaction.followup.edit(params, {
+      message_id: @message.id,
+      content: ``,
+      embeds: [
+        {
+          type: 'rich',
+          title: `Error!`,
+          description: `🔔 This is not one of your roles.`,
+          color: 0x082020,
+        },
+      ],
+      components: ,
+    });  
+``` 
 
 ##### modal_reply
 ```js  
@@ -134,25 +155,6 @@ await api.Discord.Interactions.callback.modal_reply(params, {
 
 
 
-```js
-const api = require(`mapih`);   
-
-await api.Discord.Interactions.callback.component_defer(params, {ephemeral: true});
-
-  if (!params.member.roles.includes(roleid)) {
-    await interaction.followup.edit(params, {
-      message_id: @message.id,
-      content: ``,
-      embeds: [
-        {
-          type: 'rich',
-          title: `Error!`,
-          description: `🔔 This is not one of your roles.`,
-          color: 0x082020,
-        },
-      ],
-      components: ,
-    });  
-```  
+  
 
 [Back to Top](https://github.com/gidsola/mapih/wiki/Interactions)
