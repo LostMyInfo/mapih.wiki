@@ -1,5 +1,6 @@
 
-### Create  [Dev Docs](https://discord.com/developers/docs/resources/guild#create-guild)
+### Create  
+  - [Dev Docs](https://discord.com/developers/docs/resources/guild#create-guild)
   - This endpoint only requires a name. All other options are optional.
 ```js
         const api = require('mapih');
@@ -8,7 +9,8 @@
         })
 ```
 
-### Get  [Dev Docs](https://discord.com/developers/docs/resources/guild#get-guild)
+### Get  
+  - [Dev Docs](https://discord.com/developers/docs/resources/guild#get-guild)
   - If `with_counts` is set to `true`, this endpoint will also return `approximate_member_count` and `approximate_presence_count` for the guild.
 ```js
         const api = require('mapih');
