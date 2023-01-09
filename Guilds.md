@@ -9,6 +9,7 @@
         })
 ```
 
+
 ### getGuild  
   - [Dev Docs](https://discord.com/developers/docs/resources/guild#get-guild)
   - If `with_counts` is set to `true`, this endpoint will also return `approximate_member_count` and `approximate_presence_count` for the guild.
@@ -20,6 +21,7 @@
         })
 ```
 
+
 ### previewGuild  
   - [Dev Docs](https://discord.com/developers/docs/resources/guild#get-guild-preview)
   - Returns the [guild preview](https://discord.com/developers/docs/resources/guild#guild-preview-object) object for the given id. If the user is not in the guild, then the guild must be lurkable.
@@ -29,6 +31,7 @@
             guild_id: '0123456789123456789'
         })
 ```
+
 
 ### modifyGuild  
   - [Dev Docs](https://discord.com/developers/docs/resources/guild#modify-guild)
@@ -40,3 +43,4 @@
             guild_id: '0123456789123456789'
         })
 ```
+
