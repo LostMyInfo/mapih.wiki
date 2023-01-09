@@ -33,7 +33,7 @@
 ### modifyGuild  
   - [Dev Docs](https://discord.com/developers/docs/resources/guild#modify-guild)
   - Modify a guild's settings. Requires the `MANAGE_GUILD` permission. Returns the updated [guild](https://discord.com/developers/docs/resources/guild#guild-object) object on success. Fires a [Guild Update](https://discord.com/developers/docs/topics/gateway-events#guild-update) Gateway event.
->**_ i _** All parameters to this endpoint are optional
+>**_📍_** All parameters to this endpoint are optional
 ```js
         const api = require('mapih');
         api.Discord.Guilds.modifyGuild({
