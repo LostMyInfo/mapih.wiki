@@ -26,7 +26,8 @@
 | followup.del  | Deletes a followup message for an Interaction.  |
 
 ### Examples:
-
+#### Callbacks
+##### defer
 ```js  
 const api = require(`mapih`);   
 
@@ -46,7 +47,7 @@ await api.Discord.Interactions.callback.defer(params, {ephemeral: false});
   }
 ```  
 
-
+##### modal_reply
 ```js  
 const api = require(`mapih`);   
 
