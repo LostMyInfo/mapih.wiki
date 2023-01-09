@@ -45,3 +45,46 @@
 ```
   
   
+### deleteGuild
+  - [Dev Docs](https://discord.com/developers/docs/resources/guild#delete-guild)
+  - Delete a guild permanently. User must be owner. Returns `204 No Content` on success. Fires a [Guild Delete](https://discord.com/developers/docs/topics/gateway-events#guild-delete) Gateway event.  
+```js
+        const api = require('mapih');
+        api.Discord.Guilds.deleteGuild({
+            guild_id: '0123456789123456789'
+        })
+```
+
+
+### getAllGuildBans
+  - [Dev Docs](https://discord.com/developers/docs/resources/guild#get-guild-bans)
+  - Returns a list of [ban](https://discord.com/developers/docs/resources/guild#ban-object) objects for the users banned from this guild. Requires the `BAN_MEMBERS` permission.  
+```js
+        const api = require('mapih');
+        api.Discord.Guilds.getAllGuildBans({
+            guild_id: '0123456789123456789',
+            limit: 10
+        })
+```
+
+### getGuildBan
+  - [Dev Docs](https://discord.com/developers/docs/resources/guild#get-guild-ban)
+  - Returns a [ban](https://discord.com/developers/docs/resources/guild#ban-object) object for the given user or a 404 not found if the ban cannot be found. Requires the `BAN_MEMBERS` permission.  
+```js
+        const api = require('mapih');
+        api.Discord.Guilds.getGuildBan({
+            guild_id: '0123456789123456789',
+            user_id: '0123456789123456789'
+        })
+```
+
+### createGuildBan
+  - [Dev Docs](https://discord.com/developers/docs/resources/guild#create-guild-ban)
+  - Create a guild ban, and optionally delete previous messages sent by the banned user. Requires the `BAN_MEMBERS` permission. Returns a 204 empty response on success. Fires a [Guild Ban Add](https://discord.com/developers/docs/topics/gateway-events#guild-ban-add) Gateway event.  
+```js
+        const api = require('mapih');
+        api.Discord.Guilds.createGuildBan({
+            guild_id: '0123456789123456789',
+            user_id: '0123456789123456789'
+        })
+```
