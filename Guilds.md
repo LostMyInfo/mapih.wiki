@@ -112,7 +112,7 @@
         })
 ```
 
-## Guilds channels  
+# Guilds channels  
 
 ### getChannels
   - [Dev Docs](https://discord.com/developers/docs/resources/guild#get-guild-channels)
