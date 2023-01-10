@@ -212,3 +212,29 @@
         })
 ```
 
+
+### addGuildMemberRole
+  - [Dev Docs](https://discord.com/developers/docs/resources/guild#add-guild-member-role)
+  - Adds a role to a [guild member](https://discord.com/developers/docs/resources/guild#guild-member-object). Requires the `MANAGE_ROLES` permission. Returns a 204 empty response on success. Fires a [Guild Member Update](https://discord.com/developers/docs/topics/gateway-events#guild-member-update) Gateway event.  
+```js
+        const api = require('mapih');
+        api.Discord.Guilds.members.addGuildMemberRole({
+            guild_id: '0123456789123456789',
+            user_id: '0123456789123456789',
+            role_id: '0123456789123456789'
+        })
+```
+
+
+### removeGuildMemberRole
+  - [Dev Docs](https://discord.com/developers/docs/resources/guild#remove-guild-member-role)
+  - Removes a role from a [guild member](https://discord.com/developers/docs/resources/guild#guild-member-object). Requires the `MANAGE_ROLES` permission. Returns a 204 empty response on success. Fires a [Guild Member Update](https://discord.com/developers/docs/topics/gateway-events#guild-member-update) Gateway event.  
+```js
+        const api = require('mapih');
+        api.Discord.Guilds.members.removeGuildMemberRole({
+            guild_id: '0123456789123456789',
+            user_id: '0123456789123456789',
+            role_id: '0123456789123456789'
+        })
+```
+
