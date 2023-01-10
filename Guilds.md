@@ -173,7 +173,7 @@
 
 
 ### getAllMembers
-  - [Dev Docs](https://discord.com/developers/docs/resources/guild#get-guild-channels)
+  - [Dev Docs](https://discord.com/developers/docs/resources/guild#list-guild-members)
   - Returns a list of [guild member](https://discord.com/developers/docs/resources/guild#guild-member-object) objects that are members of the guild.  
 ```js
         const api = require('mapih');
@@ -182,3 +182,33 @@
             limit: 50
         })
 ```
+
+### removeGuildMember
+  - [Dev Docs](https://discord.com/developers/docs/resources/guild#remove-guild-member)
+  - Removes a role from a [guild member](https://discord.com/developers/docs/resources/guild#guild-member-object). Requires the `MANAGE_ROLES` permission. Returns a 204 empty response on success. Fires a [Guild Member Update](https://discord.com/developers/docs/topics/gateway-events#guild-member-update) Gateway event.  
+```js
+        const api = require('mapih');
+        api.Discord.Guilds.members.removeGuildMember({
+            guild_id: '0123456789123456789',
+            user_id: '0123456789123456789'
+        })
+```
+
+### modifyGuildMember
+  - [Dev Docs](https://discord.com/developers/docs/resources/guild#modify-guild-member)
+  - Modify attributes of a [guild member](https://discord.com/developers/docs/resources/guild#guild-member-object). Returns a 200 OK with the [guild member](https://discord.com/developers/docs/resources/guild#guild-member-object) as the body. Fires a [Guild Member Update](https://discord.com/developers/docs/topics/gateway-events#guild-member-update) Gateway event. If the `channel_id` is set to null, this will force the target user to be disconnected from voice.  
+```js
+        const api = require('mapih');
+        api.Discord.Guilds.members.modifyGuildMember({
+            guild_id: '0123456789123456789',
+            user_id: '0123456789123456789',
+            // the following parameters are optional
+            nick: ?,
+            role: ?,
+            mute: ?,
+            deaf: ?,
+            channel_id: ?,
+            communication_disabled_until: ?
+        })
+```
+
