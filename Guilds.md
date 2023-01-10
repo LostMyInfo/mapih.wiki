@@ -238,5 +238,6 @@
         })
 ```
 
-                                                                              
+
+***
 [Back to Top](https://github.com/gidsola/mapih/wiki/Guilds)
