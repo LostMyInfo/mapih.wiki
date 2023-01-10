@@ -1,0 +1,1 @@
+image::https://github.com/gidsola/Ghastli/blob/main/images/embed_banner.gif?raw=true[pretty]
